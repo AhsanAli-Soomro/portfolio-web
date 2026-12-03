@@ -228,6 +228,15 @@ const ProjectModal = ({ project, onClose, onNext, onPrev }) => {
                 )}
               </>
             )}
+            {project.privacyPolicy && (
+              <Link
+                href={`/Projects/${project.slug}/privacy-policy`}
+                onClick={onClose}
+                className="button-ghost"
+              >
+                Privacy Policy
+              </Link>
+            )}
           </div>
         </div>
       </div>

@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { IconCode, IconDeviceGamepad2, IconX } from "@tabler/icons-react";
+import Link from "next/link";
+import { IconCode, IconDeviceGamepad2, IconShieldLock, IconX } from "@tabler/icons-react";
 
 export default function ProjectDemoActions({ project }) {
   const [openPreview, setOpenPreview] = useState(false);
@@ -45,6 +46,16 @@ export default function ProjectDemoActions({ project }) {
           <IconCode size={18} />
           {project.cta?.breakdownLabel || "Technical Breakdown"}
         </a>
+
+        {project.privacyPolicy && (
+          <Link
+            href={`/Projects/${project.slug}/privacy-policy`}
+            className="button-ghost"
+          >
+            <IconShieldLock size={18} />
+            Privacy Policy
+          </Link>
+        )}
       </div>
 
       {openPreview && (
@@ -81,12 +92,12 @@ export default function ProjectDemoActions({ project }) {
                 className="object-cover"
               />
               <div className="demo-hud-badge">
-                <span>60 FPS URP · Mobile &amp; Desktop Ready</span>
+                <span>60 FPS URP · Android &amp; Steam</span>
               </div>
             </div>
 
             <p className="modal-content" style={{ marginTop: "18px", fontSize: "14px" }}>
-              In-engine gameplay capture showing real-time muzzle flash mesh VFX, holographic ADS sight, procedural shell ejection, wave counter HUD, and ergonomic mobile touch controls.
+              In-engine gameplay capture showing Sector 7 dark forest trails, holographic ADS sight, procedural muzzle flash VFX, shell ejection, wave kill counter HUD, and ergonomic mobile touch controls.
             </p>
           </div>
         </div>

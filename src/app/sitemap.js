@@ -53,6 +53,16 @@ export default function sitemap() {
     priority: 0.7,
   }));
 
+  // Project privacy policy pages
+  const privacyRoutes = projectsData
+    .filter((project) => project.privacyPolicy)
+    .map((project) => ({
+      url: `${SITE_URL}/Projects/${project.slug}/privacy-policy`,
+      lastModified: currentDate,
+      changeFrequency: "yearly",
+      priority: 0.5,
+    }));
+
   // Dynamic blog pages
   const blogRoutes = blogsData.map((blog) => ({
     url: `${SITE_URL}/Blogs/${blog.slug}`,
@@ -63,5 +73,5 @@ export default function sitemap() {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...projectRoutes, ...blogRoutes];
+  return [...staticRoutes, ...projectRoutes, ...privacyRoutes, ...blogRoutes];
 }

@@ -37,16 +37,28 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahsanalisoomro.vercel.app/Projects/zombie-jungle-survival</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://ahsanalisoomro.vercel.app/Projects/dead-trail</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ahsanalisoomro.vercel.app/Projects/dead-trail/privacy-policy</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ahsanalisoomro.vercel.app/Projects/arrow-out</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ahsanalisoomro.vercel.app/Projects/arrow-out/privacy-policy</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ahsanalisoomro.vercel.app/Projects/ai-content-video-pipeline</loc>

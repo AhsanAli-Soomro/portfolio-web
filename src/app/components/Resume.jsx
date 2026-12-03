@@ -64,14 +64,14 @@ const experience = [
 
 const featuredProjects = [
   {
-    title: "Dead Trail - Sector 7 (Zombie Jungle Survival) — 3D Tactical FPS",
-    subtitle: "Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C# · Mobile & Steam",
-    href: "/Projects/zombie-jungle-survival",
+    title: "Dead Trail: Sector 7 — 3D Tactical Zombie Survival FPS",
+    subtitle: "Ahsan Dec Studio · Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C#",
+    href: "/Projects/dead-trail",
     points: [
-      "Engineered a modular 8-weapon tactical arsenal with dynamic attachments (optics, suppressors, foregrips, lasers), ADS scope alignment, custom recoil curves, and an in-game inventory/shop system.",
+      "Engineered a modular tactical arsenal (Dual Pistols, M4A1 Carbine, Pump Shotgun, AK-47, G36C, FAMAS, SCAR-H, Marksman DMR) with modular optics (Iron Sights, Red Dot, Holo, 2x, 4x, 6x Sniper) and Combat Shop & Armory progression (Coins, Weapon Skins, Loadout Inventory).",
       "Built a real-time skinned-mesh dismemberment system in C# using runtime BakeMesh vertex and bone-weight extraction for physically simulated limb detachment.",
-      "Designed procedural combat feedback including 3D starburst muzzle flash meshes, directional hit-shake, dynamic BPM heartbeat audio synthesis, and 3D spatial soundscapes.",
-      "Developed dual mobile touch HUD controls (virtual joystick, auto-fire, ADS zoom) and desktop input optimized for 60 FPS in Unity 6 URP.",
+      "Designed the 100-Kill Survival Challenge culminating in the Mutant Alpha Boss encounter, paired with 3D spatial soundscapes and procedural combat feedback.",
+      "Developed ergonomic mobile touch HUD controls (virtual joystick, auto-fire, ADS zoom) hardware-optimized for smooth Android and Steam performance in Unity 6 URP.",
     ],
   },
   {

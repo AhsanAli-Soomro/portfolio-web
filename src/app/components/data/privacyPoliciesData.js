@@ -65,4 +65,75 @@ export const privacyPoliciesData = [
       },
     ],
   },
+  {
+    slug: "dead-trail",
+    appName: "Dead Trail: Sector 7",
+    developer: "Ahsan Dec Studio",
+    website: "https://ahsanalisoomro.vercel.app",
+    effectiveDate: "December 3, 2026",
+    intro:
+      "This Privacy Policy explains how Ahsan Dec Studio handles information when you play Dead Trail: Sector 7 on Android and supported mobile platforms.",
+
+    sections: [
+      {
+        title: "Information Collection and Use",
+        paragraphs: [
+          "Dead Trail: Sector 7 is designed for offline and single-player tactical gameplay without requiring user account registration or login.",
+          "Ahsan Dec Studio does not directly collect, store, or transmit personally identifiable information (PII) such as your real name, email address, phone number, or home address on developer-owned servers.",
+        ],
+      },
+      {
+        title: "Local Game Progress Storage (PlayerPrefs)",
+        paragraphs: [
+          "Your gameplay progress—including your virtual coins balance, unlocked tactical weapons, modular optics/scopes, weapon skins, loadout inventory, survival high scores, and graphics/audio settings—is stored locally on your device via Unity PlayerPrefs.",
+          "This local save data remains solely on your device to preserve your game state between sessions and is never uploaded to external developer servers.",
+        ],
+      },
+      {
+        title: "Third-Party Services & Advertising (Google AdMob & Google Play Services)",
+        paragraphs: [
+          "Dead Trail: Sector 7 integrates Google Play Services and Google AdMob to deliver rewarded and interstitial advertisements, support core Android platform functionality, and help prevent invalid traffic or fraud.",
+          "These third-party SDKs may automatically collect and process device identifiers (such as the Google Advertising ID), device model, operating system version, IP-derived approximate location, app crash diagnostics, and ad interaction events in accordance with Google's privacy and advertising policies. Where required by regional regulations (such as GDPR), user consent choices are presented before personalized ads are served.",
+        ],
+        links: [
+          {
+            label: "Google's Privacy Policy",
+            href: "https://policies.google.com/privacy",
+          },
+          {
+            label: "Google AdMob Policy & Information",
+            href: "https://support.google.com/admob/answer/6128543",
+          },
+        ],
+      },
+      {
+        title: "Data Security & User Choices (Opt-Out)",
+        paragraphs: [
+          "We apply reasonable technical safeguards to minimize data exposure and keep all gameplay progression strictly local on your device. Because third-party ad networks may process device-level identifiers, transmission to Google services is protected using standard encrypted HTTPS connections.",
+          "You can opt out of personalized advertising or reset your Advertising ID at any time through your Android Device Settings (Settings > Google > Ads > Delete advertising ID or Opt out of Ads Personalization). You can also remove all locally stored game progress (PlayerPrefs) by clearing the app's storage in Android settings or uninstalling Dead Trail: Sector 7.",
+        ],
+      },
+      {
+        title: "Children's Privacy (Age Rating Compliance)",
+        paragraphs: [
+          "Dead Trail: Sector 7 features fictional zombie survival combat and is intended for audiences aged 16+ (Teen / Mature).",
+          "We do not knowingly collect or solicit personal data from children under the age of 13 (or the applicable minimum age in your jurisdiction under COPPA or GDPR). If you believe a child has provided personal information through any third-party service, please contact us immediately so we can address the issue.",
+        ],
+      },
+      {
+        title: "Changes to This Policy & Contact Information",
+        paragraphs: [
+          "Ahsan Dec Studio may update this Privacy Policy periodically as game features, ad integrations, or legal compliance requirements evolve. Any updates will be published on this page with a revised effective date.",
+          "If you have any questions, data safety inquiries, or support requests regarding Dead Trail: Sector 7, please contact Ahsan Dec Studio:",
+        ],
+        email: "ahsanalisoomro147@gmail.com",
+        links: [
+          {
+            label: "Ahsan Dec Studio Portfolio",
+            href: "https://ahsanalisoomro.vercel.app",
+          },
+        ],
+      },
+    ],
+  },
 ];

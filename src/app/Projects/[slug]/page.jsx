@@ -120,16 +120,20 @@ export default async function ProjectDetailPage({ params }) {
         </nav>
 
         <span className="section-index">
-          {project.role || "Project case study"}
+          {project.publisher || project.role || "Project case study"}
         </span>
         <h1 className="detail-title">{project.heading || project.title}</h1>
+        {project.subtitle && (
+          <p className="hero-tagline" style={{ marginTop: "-8px", marginBottom: "14px" }}>
+            {project.subtitle}
+          </p>
+        )}
         
         {/* Visible Author attribution */}
         <p className="article-meta" style={{ display: "flex", alignItems: "center", gap: "8px", margin: "10px 0 16px" }}>
           <IconUser size={16} />
           <span>
-            Project by <strong>Ahsan Ali Soomro (Ahsan Soomro)</strong> ·{" "}
-            {project.role || "Full Stack Developer"}
+            Developer / Publisher: <strong>{project.publisher || "Ahsan Ali Soomro (Ahsan Soomro)"}</strong>
           </span>
         </p>
 

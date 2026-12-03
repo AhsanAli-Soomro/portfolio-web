@@ -1,4 +1,3 @@
-
 export default function PrivacyPolicy({ data }) {
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 px-4 py-10 sm:px-6 lg:px-8">
@@ -7,7 +6,7 @@ export default function PrivacyPolicy({ data }) {
           {/* Header */}
           <div className="border-b border-slate-200 bg-gradient-to-r from-slate-950 via-slate-900 to-slate-800 px-6 py-10 text-white sm:px-10 sm:py-14">
             <div className="mb-4 inline-flex items-center rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium tracking-wide text-slate-200">
-              Legal Information
+              {data.developer ? `Legal Information · ${data.developer}` : "Legal Information"}
             </div>
 
             <h1 className="max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
@@ -26,6 +25,15 @@ export default function PrivacyPolicy({ data }) {
               <span className="font-medium text-white">
                 {data.effectiveDate}
               </span>
+
+              {data.developer && (
+                <>
+                  <span className="text-slate-400">·</span>
+                  <span className="rounded-full bg-white/10 px-3 py-1.5 text-slate-200">
+                    Developer: <strong className="font-semibold text-white">{data.developer}</strong>
+                  </span>
+                </>
+              )}
             </div>
           </div>
 
@@ -106,7 +114,8 @@ export default function PrivacyPolicy({ data }) {
           {/* Footer */}
           <div className="border-t border-slate-200 bg-slate-50 px-6 py-5 sm:px-10">
             <p className="text-center text-sm text-slate-500">
-              © {new Date().getFullYear()} {data.appName}. All rights reserved.
+              © {new Date().getFullYear()} {data.appName}
+              {data.developer ? ` · ${data.developer}` : ""}. All rights reserved.
             </p>
           </div>
         </div>
