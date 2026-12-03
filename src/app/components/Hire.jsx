@@ -40,10 +40,10 @@ export default function Hire() {
     <main className="inner-page hire-page">
       <div className="page-container hire-layout">
         <section className="hire-copy" aria-labelledby="hire-heading">
-          <span className="section-index hero-animate">Contact / Start a project</span>
-          <h1 id="hire-heading" className="page-title hero-animate">Hire Ahsan Ali Soomro<br /><em>(Ahsan Soomro)</em></h1>
+          <span className="section-index hero-animate">Contact / Remote Roles &amp; Collaborations</span>
+          <h1 id="hire-heading" className="page-title hero-animate">Work with<br /><em>Ahsan Ali Soomro</em></h1>
           <p className="page-lead hero-animate">
-            Ahsan Ali Soomro is a Full Stack Developer & UI Engineer based in Hyderabad, Pakistan. Share what you&apos;re building, where you are in the process, and what success looks like. I&apos;ll reply within 24 hours.
+            Game Developer (Unity 6 · C# · Godot), AI Automation &amp; Workflows Builder, and Full-Stack Engineer open to remote roles, studio collaborations, and technical consulting.
           </p>
           <div className="contact-details hero-animate">
             <a href="mailto:ahsanalisoomro147@gmail.com">
@@ -53,8 +53,13 @@ export default function Hire() {
               <IconClock /><span><small>Response time</small>Usually within 24 hours</span>
             </div>
             <div>
-              <IconWorld /><span><small>Based in</small>Hyderabad, Pakistan · Worldwide</span>
+              <IconWorld /><span><small>Location</small>Hyderabad, Pakistan · Remote Worldwide</span>
             </div>
+          </div>
+          <div className="about-socials hero-animate" style={{ marginTop: "28px" }}>
+            <a href="https://www.linkedin.com/in/ahsanali-soomro" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/AhsanAli-Soomro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout" target="_blank" rel="noopener noreferrer">Google Play (Arrow Out) ↗</a>
           </div>
         </section>
         <section className="contact-form-card hero-animate">

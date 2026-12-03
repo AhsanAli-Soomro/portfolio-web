@@ -4,31 +4,33 @@ import { SITE_URL, siteConfig } from "@/config/site";
 const pageUrl = `${SITE_URL}/Projects`;
 
 export const metadata = {
-  title: "Projects | Ahsan Ali Soomro (Ahsan Soomro)",
+  title: "Games, AI & Web Projects — Game Developer | AI Workflows | Full-Stack Engineer",
   description:
-    "Explore web applications and software systems built by Ahsan Ali Soomro (Ahsan Soomro) using Next.js, React, Node.js, TypeScript, and modern web architecture.",
+    "Explore Mobile & Steam games (Dead Trail - Sector 7, Arrow Out, 3D Wizard's Chess), AI automation workflows, and Full-Stack React/Next.js builds by Ahsan Ali Soomro.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Projects by Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Projects by Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack",
     siteName: siteConfig.name,
     description:
-      "Showcase of Full Stack and frontend projects built with Next.js, React, Node.js, and TypeScript.",
+      "Mobile & Steam games built with Unity 6, C#, Godot & Phaser, AI automation pipelines, and Full-Stack React/Next.js applications.",
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: "Projects by Ahsan Ali Soomro (Ahsan Soomro)",
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: "Projects by Ahsan Ali Soomro — Game Developer, AI Workflows & Full-Stack Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Projects by Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Projects by Ahsan Ali Soomro — Game Dev, AI Workflows & Full-Stack",
     description:
-      "A portfolio of web applications and interfaces engineered by Ahsan Ali Soomro.",
+      "Mobile & Steam games, AI automation pipelines, and full-stack web apps engineered by Ahsan Ali Soomro.",
     images: [siteConfig.ogImage],
   },
   robots: { index: true, follow: true },
@@ -40,9 +42,9 @@ export default function ProjectsListPage() {
     "@type": "CollectionPage",
     "@id": `${pageUrl}#webpage`,
     url: pageUrl,
-    name: "Projects by Ahsan Ali Soomro (Ahsan Soomro)",
+    name: "Projects by Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack",
     description:
-      "Portfolio of projects and web applications engineered by Ahsan Ali Soomro.",
+      "Portfolio of Game Development, AI & Automation, and Full-Stack Web projects engineered by Ahsan Ali Soomro.",
     isPartOf: { "@id": `${SITE_URL}#website` },
     author: {
       "@type": "Person",

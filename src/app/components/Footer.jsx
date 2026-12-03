@@ -1,4 +1,4 @@
-import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-react";
+import { IconBrandGithub, IconBrandGooglePlay, IconBrandLinkedin, IconMail } from "@tabler/icons-react";
 import { siteConfig } from "@/config/site";
 
 function DevToIcon({ size = 18, className = "" }) {
@@ -23,7 +23,7 @@ export default function Footer() {
         <a href="/" className="brand" aria-label="Ahsan Ali Soomro Home">
           <span>&lt;</span>ahsan<span>/&gt;</span>
         </a>
-        <p>© {new Date().getFullYear()} Ahsan Ali Soomro (Ahsan Soomro). All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Ahsan Ali Soomro (Ahsan Soomro). Game Developer · AI Workflows · Full-Stack Engineer.</p>
       </div>
 
       <nav className="footer-nav" aria-label="Footer navigation">
@@ -46,6 +46,26 @@ export default function Footer() {
           <span>LinkedIn</span>
         </a>
         <a
+          href={siteConfig.socialLinks.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile of Ahsan Ali Soomro"
+          className="footer-social-item"
+        >
+          <IconBrandGithub size={18} />
+          <span>GitHub</span>
+        </a>
+        <a
+          href={siteConfig.socialLinks.googlePlayArrowOut}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Arrow Out on Google Play Store"
+          className="footer-social-item"
+        >
+          <IconBrandGooglePlay size={18} />
+          <span>Google Play</span>
+        </a>
+        <a
           href={siteConfig.socialLinks.devto}
           target="_blank"
           rel="noopener noreferrer"
@@ -56,14 +76,12 @@ export default function Footer() {
           <span>DEV.to</span>
         </a>
         <a
-          href={siteConfig.socialLinks.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub profile of Ahsan Ali Soomro"
+          href={`mailto:${siteConfig.email}`}
+          aria-label="Email Ahsan Ali Soomro"
           className="footer-social-item"
         >
-          <IconBrandGithub size={18} />
-          <span>GitHub</span>
+          <IconMail size={18} />
+          <span>Email</span>
         </a>
       </div>
     </footer>

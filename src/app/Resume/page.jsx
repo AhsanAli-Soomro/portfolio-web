@@ -4,23 +4,25 @@ import { SITE_URL, siteConfig } from "@/config/site";
 const pageUrl = `${SITE_URL}/Resume`;
 
 export const metadata = {
-  title: "Résumé | Ahsan Ali Soomro (Ahsan Soomro)",
+  title: "Résumé — Game Developer (Unity 6 · C# · Godot) | AI Workflows | Full-Stack Engineer",
   description:
-    "Explore the resume of Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer & UI Engineer with 4+ years of experience building Next.js and React products.",
+    "Résumé of Ahsan Ali Soomro (Ahsan Soomro) — Game Developer (Mobile & Steam), AI Automation & Workflows Builder, and Full-Stack Engineer.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "profile",
     url: pageUrl,
-    title: "Résumé — Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Résumé — Ahsan Ali Soomro | Game Developer, AI Workflows & Full-Stack Engineer",
     siteName: siteConfig.name,
     description:
-      "Full Stack Developer specializing in Next.js, React, Node.js, and TypeScript. Experience, skills, and education.",
+      "Experience, shipped games, AI automation pipelines, and full-stack engineering skills of Ahsan Ali Soomro.",
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: "Ahsan Ali Soomro (Ahsan Soomro) — Résumé",
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: "Ahsan Ali Soomro — Résumé",
       },
     ],
     firstName: "Ahsan",
@@ -28,9 +30,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Résumé — Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Résumé — Ahsan Ali Soomro | Game Developer & Full-Stack Engineer",
     description:
-      "Experience, projects, and skills of Full Stack Developer Ahsan Ali Soomro.",
+      "Mobile & Steam game development, AI workflows, and full-stack engineering experience of Ahsan Ali Soomro.",
     images: [siteConfig.ogImage],
   },
   robots: { index: true, follow: true },
@@ -44,9 +46,9 @@ export default function ResumePage() {
         "@type": "WebPage",
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
-        name: "Résumé | Ahsan Ali Soomro (Ahsan Soomro)",
+        name: "Résumé — Ahsan Ali Soomro",
         description:
-          "Resume/CV of Full Stack Developer Ahsan Ali Soomro — experience, projects, skills, and contact.",
+          "Resume/CV of Ahsan Ali Soomro — Game Developer (Unity 6, C#, Godot), AI Workflows Builder, and Full-Stack Engineer.",
         isPartOf: { "@id": `${SITE_URL}#website` },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         about: { "@id": `${SITE_URL}#person` },

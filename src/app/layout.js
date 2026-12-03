@@ -39,9 +39,11 @@ export const metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: `${siteConfig.name} (${siteConfig.alternateName}) - ${siteConfig.role}`,
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: `${siteConfig.name} — Game Developer, AI Workflows & Full-Stack Engineer`,
       },
     ],
   },
@@ -72,7 +74,11 @@ export default function RootLayout({ children }) {
         "@id": websiteId,
         url: SITE_URL,
         name: `${siteConfig.name} (${siteConfig.alternateName})`,
-        alternateName: [siteConfig.name, siteConfig.alternateName, `${siteConfig.alternateName} Portfolio`],
+        alternateName: [
+          siteConfig.name,
+          siteConfig.alternateName,
+          `${siteConfig.alternateName} Portfolio`,
+        ],
         description: siteConfig.description,
         inLanguage: "en",
         publisher: {

@@ -1,30 +1,34 @@
 /**
  * Centralized Site Configuration & SEO Constants
- * 
- * Update SITE_URL here to update canonical URLs, sitemaps, Open Graph, 
+ *
+ * Update SITE_URL here to update canonical URLs, sitemaps, Open Graph,
  * Twitter cards, and JSON-LD structured data site-wide.
  */
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ahsanalisoomro.vercel.app";
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://ahsanalisoomro.vercel.app";
 
 export const siteConfig = {
   name: "Ahsan Ali Soomro",
   alternateName: "Ahsan Soomro",
-  role: "Full Stack Developer",
-  shortRole: "Full Stack Developer",
-  secondaryRole: "Frontend Developer & UI Engineer",
-  tagline: "Full Stack Developer · UI Engineer",
-  
+  role: "Game Developer (Unity 6 · C# · Godot) | AI Workflows | Full-Stack Engineer",
+  shortRole: "Game Developer, AI Workflows & Full-Stack Engineer",
+  secondaryRole: "Mobile & Steam Game Developer · AI Automation Builder",
+  tagline:
+    "Game Developer (Unity 6 · C# · Godot) | Building Mobile & Steam Games + AI Workflows | Full-Stack (React/Next.js)",
+
   // SEO Metadata
-  defaultTitle: "Ahsan Ali Soomro (Ahsan Soomro) | Full Stack Developer",
-  titleTemplate: "%s | Ahsan Ali Soomro (Ahsan Soomro)",
+  defaultTitle:
+    "Ahsan Ali Soomro — Game Developer (Unity 6 · C# · Godot) | AI Workflows | Full-Stack Engineer",
+  titleTemplate: "%s | Ahsan Ali Soomro",
   description:
-    "Explore the portfolio of Ahsan Ali Soomro (Ahsan Soomro), a Full Stack Developer specializing in Next.js, React, and TypeScript. Discover projects and skills.", // Exactly 157 chars
+    "Portfolio of Ahsan Ali Soomro (Ahsan Soomro) — Game Developer (Unity 6, C#, Godot) shipping Mobile & Steam games, AI automation workflows, and full-stack Next.js apps.",
   url: SITE_URL,
-  ogImage: `${SITE_URL}/ahsan.png`,
+  ogImage: `${SITE_URL}/ahsan-hero.jpg`,
+  heroImage: "/ahsan-hero.jpg",
   email: "ahsanalisoomro147@gmail.com",
   phone: "+923173215380",
   googleSiteVerification: "BHq22lYaWsktu4xjtVQSfesRcXb-QFHwQPMbZxMBJhs",
-  
+
   // Location (city and country only, no street address)
   location: {
     city: "Hyderabad",
@@ -32,31 +36,83 @@ export const siteConfig = {
     addressCountry: "PK",
     display: "Hyderabad, Pakistan",
   },
-  
-  // Core skills for structured data (knowsAbout)
+
+  // Ordered skills for structured data (knowsAbout) — Game Dev & AI lead first
   skills: [
-    "Next.js",
-    "React",
-    "Node.js",
-    "TypeScript",
-    "JavaScript",
-    "Tailwind CSS",
-    "Full Stack Development",
-    "REST APIs",
-    "UI/UX Engineering",
-    "Performance Optimization",
-    "Web Accessibility (a11y)",
-    "PostgreSQL",
-    "MySQL",
-    "AWS",
     "Unity 6 (URP)",
     "C#",
+    "Godot 4",
+    "Phaser 3",
+    "Three.js",
+    "Mobile & Steam Game Architecture",
+    "UI/UX & Gameplay Systems",
+    "AI Agents",
+    "Workflow Automation",
+    "LLM Integrations",
+    "Python",
+    "Automated Media/Content Pipelines",
+    "React.js",
+    "Next.js",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "PHP",
+    "MongoDB",
+    "MySQL",
+    "ETL Pipelines",
+  ],
+
+  // Grouped skill pillars for UI sections
+  skillGroups: [
+    {
+      index: "01",
+      title: "Game Development",
+      subtitle: "Mobile & Steam Builds",
+      items: [
+        "Unity 6 (URP)",
+        "C#",
+        "Godot 4",
+        "Phaser 3",
+        "Three.js",
+        "Mobile & Steam Game Architecture",
+        "UI/UX & Gameplay Systems",
+      ],
+    },
+    {
+      index: "02",
+      title: "AI & Automation",
+      subtitle: "Agents & Pipelines",
+      items: [
+        "AI Agents",
+        "Workflow Automation",
+        "LLM Integrations",
+        "Python",
+        "Automated Media/Content Pipelines",
+      ],
+    },
+    {
+      index: "03",
+      title: "Full-Stack & Data",
+      subtitle: "Web Platforms & APIs",
+      items: [
+        "React.js",
+        "Next.js",
+        "JavaScript / TypeScript",
+        "Node.js",
+        "PHP",
+        "MongoDB",
+        "MySQL",
+        "ETL Pipelines",
+      ],
+    },
   ],
 
   // Social & Developer Profiles
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/ahsanali-soomro",
     github: "https://github.com/AhsanAli-Soomro",
+    googlePlayArrowOut:
+      "https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout",
     devto: "https://dev.to/ahsanali_soomro",
     twitter: "https://twitter.com/AhsanAli3860",
     facebook: "https://www.facebook.com/ahsanali.king.92",
@@ -67,10 +123,10 @@ export const siteConfig = {
   sameAs: [
     "https://www.linkedin.com/in/ahsanali-soomro",
     "https://github.com/AhsanAli-Soomro",
+    "https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout",
     "https://dev.to/ahsanali_soomro",
     "https://twitter.com/AhsanAli3860",
     "https://www.facebook.com/ahsanali.king.92",
     "https://www.instagram.com/soomroahsan_ali/",
   ],
 };
-

@@ -4,31 +4,33 @@ import { SITE_URL, siteConfig } from "@/config/site";
 const pageUrl = `${SITE_URL}/Hire`;
 
 export const metadata = {
-  title: "Hire | Ahsan Ali Soomro (Ahsan Soomro)",
+  title: "Hire & Contact — Game Developer | AI Workflows | Full-Stack Engineer",
   description:
-    "Hire Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer & UI Engineer specializing in Next.js, React, Node.js, and TypeScript. Fast, reliable web development.",
+    "Reach out to Ahsan Ali Soomro (Ahsan Soomro) for remote Game Development (Unity 6, C#, Godot), AI Automation Workflows, and Full-Stack React/Next.js roles.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Hire Ahsan Ali Soomro (Ahsan Soomro) | Full Stack Developer",
+    title: "Hire Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack Engineer",
     siteName: siteConfig.name,
     description:
-      "Work with Full Stack Developer Ahsan Ali Soomro for modern, accessible web products built with Next.js, React, and TypeScript.",
+      "Available for remote roles and collaborations in Mobile & Steam Game Development, AI Automation Pipelines, and Full-Stack Engineering.",
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: "Hire Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer",
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: "Hire Ahsan Ali Soomro — Game Developer, AI Workflows & Full-Stack Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Hire Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack",
     description:
-      "Full Stack Developer (Next.js, React, Node.js, TypeScript). Let's collaborate.",
+      "Open to remote Game Dev, AI Automation, and Full-Stack Engineering roles and collaborations.",
     images: [siteConfig.ogImage],
   },
   robots: { index: true, follow: true },
@@ -37,16 +39,16 @@ export const metadata = {
 export default function HirePage() {
   const faqs = [
     {
-      q: "What technical services does Ahsan Ali Soomro provide?",
-      a: "Ahsan specializes in Full Stack development, Next.js / React application architecture, custom UI component systems, API integrations, and performance optimization.",
+      q: "What roles and collaborations is Ahsan Ali Soomro open to?",
+      a: "Ahsan is open to remote Game Developer (Unity 6, C#, Godot), AI Automation & Workflows Builder, and Full-Stack Engineer roles as well as studio collaborations.",
     },
     {
-      q: "Is Ahsan available for remote work?",
-      a: "Yes, Ahsan is based in Hyderabad, Pakistan, and works with clients and companies worldwide across different time zones.",
+      q: "Is Ahsan available for remote international teams?",
+      a: "Yes, Ahsan is based in Hyderabad, Pakistan, and collaborates seamlessly with remote teams across global time zones.",
     },
     {
       q: "How quickly can I expect a response?",
-      a: "Ahsan typically responds to new project enquiries within 24 hours.",
+      a: "Ahsan typically responds to new project enquiries and interview requests within 24 hours.",
     },
   ];
 
@@ -57,9 +59,9 @@ export default function HirePage() {
         "@type": ["WebPage", "ContactPage"],
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
-        name: "Hire Ahsan Ali Soomro (Ahsan Soomro)",
+        name: "Hire Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack Engineer",
         description:
-          "Hire Full Stack Developer Ahsan Ali Soomro for Next.js, React, and TypeScript projects.",
+          "Contact Ahsan Ali Soomro for Game Development, AI Workflow Automation, and Full-Stack Engineering.",
         isPartOf: { "@id": `${SITE_URL}#website` },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         about: { "@id": `${SITE_URL}#person` },
@@ -74,12 +76,12 @@ export default function HirePage() {
       },
       {
         "@type": "Service",
-        name: "Full Stack Development & UI Engineering",
-        serviceType: "Web Development",
+        name: "Game Development, AI Workflows & Full-Stack Engineering",
+        serviceType: "Software & Game Development",
         areaServed: "Worldwide",
         provider: { "@id": `${SITE_URL}#person` },
         description:
-          "Full Stack web engineering with Next.js, React, Node.js, TypeScript, and modern database architecture.",
+          "Mobile & Steam game development in Unity 6 / C# / Godot, AI agent & content automation pipelines, and Full-Stack React/Next.js systems.",
         availableChannel: {
           "@type": "ServiceChannel",
           serviceUrl: pageUrl,

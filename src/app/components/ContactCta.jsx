@@ -1,7 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { IconArrowUpRight, IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-react";
+import {
+  IconArrowUpRight,
+  IconBrandGithub,
+  IconBrandGooglePlay,
+  IconBrandLinkedin,
+  IconMail,
+} from "@tabler/icons-react";
 import Reveal from "./Reveal";
 import { siteConfig } from "@/config/site";
 
@@ -25,14 +31,27 @@ export default function ContactCta() {
     <section id="contact" className="contact-section" aria-labelledby="contact-heading">
       <Reveal className="contact-panel">
         <div className="contact-orb" aria-hidden="true" />
-        <span className="section-index">03 / Let&apos;s collaborate</span>
-        <h2 id="contact-heading">Have an idea?<br /><em>Let&apos;s make it real.</em></h2>
+        <span className="section-index">04 / Remote Roles &amp; Collaborations</span>
+        <h2 id="contact-heading">
+          Let&apos;s ship your next<br /><em>game, AI tool, or app.</em>
+        </h2>
         <p>
-          I&apos;m always interested in ambitious products, thoughtful teams, and work that makes a real-world difference. Let&apos;s connect and build something exceptional.
+          Open to remote Game Developer, AI Automation, and Full-Stack Engineering roles as well as studio collaborations. Reach out directly or connect across platforms.
         </p>
-        <Link href="/Hire" className="button-light">Start a conversation <IconArrowUpRight size={18} /></Link>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "center" }}>
+          <Link href="/Hire" className="button-light">
+            Start a conversation <IconArrowUpRight size={18} />
+          </Link>
+          <a
+            href={`mailto:${siteConfig.email}`}
+            className="button-light"
+            style={{ background: "rgba(255,255,255,0.12)", color: "#fff", border: "1px solid rgba(255,255,255,0.22)" }}
+          >
+            <IconMail size={17} /> {siteConfig.email}
+          </a>
+        </div>
 
-        {/* Visible social profile links */}
+        {/* Visible social & store profile links */}
         <div className="contact-social-bar" aria-label="Direct profile links for Ahsan Ali Soomro">
           <span>Connect with Ahsan:</span>
           <a
@@ -44,12 +63,12 @@ export default function ContactCta() {
             <IconBrandLinkedin size={17} /> LinkedIn
           </a>
           <a
-            href={siteConfig.socialLinks.devto}
+            href={siteConfig.socialLinks.googlePlayArrowOut}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="DEV.to profile of Ahsan Ali Soomro"
+            aria-label="Arrow Out on Google Play Store"
           >
-            <DevToIcon size={17} /> DEV.to
+            <IconBrandGooglePlay size={17} /> Google Play
           </a>
           <a
             href={siteConfig.socialLinks.github}
@@ -58,6 +77,14 @@ export default function ContactCta() {
             aria-label="GitHub profile of Ahsan Ali Soomro"
           >
             <IconBrandGithub size={17} /> GitHub
+          </a>
+          <a
+            href={siteConfig.socialLinks.devto}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="DEV.to profile of Ahsan Ali Soomro"
+          >
+            <DevToIcon size={17} /> DEV.to
           </a>
         </div>
       </Reveal>

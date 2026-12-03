@@ -4,23 +4,25 @@ import { SITE_URL, siteConfig } from "@/config/site";
 const pageUrl = `${SITE_URL}/About`;
 
 export const metadata = {
-  title: "About | Ahsan Ali Soomro (Ahsan Soomro)",
+  title: "About — Game Developer (Unity 6 · C# · Godot) | AI Workflows | Full-Stack Engineer",
   description:
-    "Learn about Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer based in Hyderabad, Pakistan. Explore background, skills in Next.js, and featured projects.",
+    "About Ahsan Ali Soomro (Ahsan Soomro) — Game Developer (Mobile & Steam), AI Automation & Workflows Builder, and Full-Stack Engineer based in Hyderabad, Pakistan.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "profile",
     url: pageUrl,
-    title: "About Ahsan Ali Soomro (Ahsan Soomro) | Full Stack Developer",
+    title: "About Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack Engineer",
     siteName: siteConfig.name,
     description:
-      "Full Stack Developer specializing in Next.js, React, Node.js, and TypeScript. Learn about Ahsan Ali Soomro.",
+      "Game Developer (Unity 6, C#, Godot 4), AI Automation Pipelines & Agents Builder, and Full-Stack React/Next.js Engineer.",
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: "Ahsan Ali Soomro (Ahsan Soomro) - Full Stack Developer",
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: "Ahsan Ali Soomro — Game Developer, AI Workflows & Full-Stack Engineer",
       },
     ],
     firstName: "Ahsan",
@@ -28,9 +30,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "About Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack Engineer",
     description:
-      "Full Stack Developer specializing in Next.js, React, Node.js, and TypeScript.",
+      "Game Developer (Unity 6, C#, Godot), AI Automation Pipelines, and Full-Stack React/Next.js Engineer.",
     images: [siteConfig.ogImage],
   },
   robots: { index: true, follow: true },
@@ -39,16 +41,16 @@ export const metadata = {
 export default function AboutPage() {
   const faqs = [
     {
-      q: "What technologies does Ahsan Ali Soomro work with?",
-      a: "Ahsan specializes in Full Stack development with Next.js, React, Node.js, TypeScript, Tailwind CSS, REST APIs, and database engineering.",
+      q: "What game engines and stacks does Ahsan Ali Soomro specialize in?",
+      a: "Ahsan builds Mobile and Steam games in Unity 6 (URP), C#, Godot 4, Phaser 3, and Three.js, alongside AI automation pipelines in Python and full-stack apps with React.js, Next.js, Node.js, PHP, MongoDB, and MySQL.",
     },
     {
-      q: "Where is Ahsan Ali Soomro located?",
-      a: "Ahsan is based in Hyderabad, Pakistan, and collaborates remotely with clients and companies worldwide.",
+      q: "What AI and automation systems does Ahsan build?",
+      a: "Ahsan engineers AI agents, LLM workflow automation, automated content and video pipelines, and ETL pipelines for businesses and creators.",
     },
     {
-      q: "Is Ahsan Ali Soomro available for freelance or contract roles?",
-      a: "Yes, Ahsan is available for freelance projects, contract engagements, and full-time opportunities. Reach out via the Hire page.",
+      q: "Is Ahsan Ali Soomro open to remote roles and collaborations?",
+      a: "Yes. Based in Hyderabad, Pakistan, Ahsan is available for remote Game Developer, AI Workflow, and Full-Stack Engineer roles as well as studio collaborations.",
     },
   ];
 
@@ -59,9 +61,9 @@ export default function AboutPage() {
         "@type": "WebPage",
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
-        name: "About Ahsan Ali Soomro (Ahsan Soomro)",
+        name: "About Ahsan Ali Soomro — Game Developer | AI Workflows | Full-Stack Engineer",
         description:
-          "About Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer & UI Engineer based in Hyderabad, Pakistan.",
+          "About Ahsan Ali Soomro (Ahsan Soomro) — Game Developer (Mobile & Steam), AI Automation Builder, and Full-Stack Engineer.",
         isPartOf: { "@id": `${SITE_URL}#website` },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       },

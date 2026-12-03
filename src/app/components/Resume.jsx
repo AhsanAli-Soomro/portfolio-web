@@ -2,7 +2,16 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { IconArrowUpRight, IconBrandGithub, IconBrandLinkedin, IconDownload, IconMail, IconMapPin, IconPhone } from "@tabler/icons-react";
+import {
+  IconArrowUpRight,
+  IconBrandGithub,
+  IconBrandGooglePlay,
+  IconBrandLinkedin,
+  IconDownload,
+  IconMail,
+  IconMapPin,
+  IconPhone,
+} from "@tabler/icons-react";
 import Reveal from "./Reveal";
 import { siteConfig } from "@/config/site";
 
@@ -23,66 +32,71 @@ function DevToIcon({ size = 18, className = "" }) {
 
 const experience = [
   {
-    role: "Full Stack / React.js Developer",
-    company: "Verge Systems · WebHR",
+    role: "Indie Game Developer & AI Workflows Builder",
+    company: "AHS Studio · Mobile & Steam Releases",
+    date: "2024 — Present",
+    points: [
+      "Developing Dead Trail - Sector 7 (Zombie Jungle Survival), a 3D tactical FPS in Unity 6 (URP) & C# targeting Mobile and Steam with an 8-weapon modular arsenal, ADS alignment, skinned-mesh dismemberment, and shop/inventory systems.",
+      "Published Arrow Out live on Google Play Store (com.ahsstudio.arrowout) alongside a 100-in-1 HTML5/Phaser offline arcade suite and 3D Wizard's Chess in Three.js.",
+      "Engineered Python-based AI content/video automation pipelines, LLM integrations, and multi-step AI agent workflows.",
+    ],
+  },
+  {
+    role: "Full-Stack Software Engineer",
+    company: "Verge Systems · WebHR & Product Engineering",
     date: "Apr 2024 — Present",
     points: [
-      "Building scalable product interfaces and reusable component systems with React and Next.js.",
-      "Optimized load times and Core Web Vitals through state pruning, lazy loading, and caching.",
-      "Partnering with cross-functional product and backend teams to ship reliable full-stack features.",
+      "Building scalable product interfaces, reusable component systems, and backend integrations with React.js, Next.js, Node.js, and TypeScript.",
+      "Improved application performance and Core Web Vitals through state optimization, lazy loading, and caching.",
+      "Collaborating with cross-functional product and engineering teams to deliver reliable full-stack features and ETL workflows.",
     ],
   },
   {
-    role: "Frontend Developer",
-    company: "WebSolve",
-    date: "Nov 2023 — Jan 2024",
+    role: "Full-Stack / Frontend Developer & Infrastructure",
+    company: "WebSolve · GENTEC Soft",
+    date: "Jun 2023 — Jan 2024",
     points: [
-      "Created responsive, visually polished web applications tailored to client requirements.",
-      "Ensured consistent cross-browser performance and robust responsive layouts.",
-    ],
-  },
-  {
-    role: "Network Engineer",
-    company: "GENTEC Soft",
-    date: "Jun 2023 — Sep 2023",
-    points: [
-      "Reduced system downtime through proactive infrastructure monitoring.",
-      "Configured and maintained secure networking topology for operations.",
+      "Built responsive web platforms and client applications across React, JavaScript, PHP, and MySQL/MongoDB.",
+      "Reduced system downtime through proactive network monitoring and secure operational infrastructure setup.",
     ],
   },
 ];
 
 const featuredProjects = [
   {
-    title: "Zombie Jungle Survival — 3D Tactical FPS",
-    subtitle: "Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C#",
+    title: "Dead Trail - Sector 7 (Zombie Jungle Survival) — 3D Tactical FPS",
+    subtitle: "Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C# · Mobile & Steam",
     href: "/Projects/zombie-jungle-survival",
     points: [
-      "Engineered a modular 8-weapon tactical arsenal (Dual Pistols, Pump Shotgun, M4A1, FAMAS, G36C, SCAR-H, AK-47, and Scoped Marksman DMR) with dynamic attachment mounting (optics, suppressors, foregrips, tactical lasers), custom recoil curves, and wave-based progression.",
-      "Built a real-time skinned-mesh dismemberment system in C# using runtime BakeMesh vertex and bone-weight extraction to detach and physically simulate severed limbs and heads on impact.",
-      "Designed procedural combat and horror feedback systems, including custom 3D starburst muzzle flash meshes, directional camera hit-shake/death collapse animations, dynamic BPM low-health heartbeat audio synthesis, and 3D spatial soundscapes.",
-      "Developed ergonomic mobile FPS touch HUD & controls (virtual thumb joystick, auto-fire toggle, ADS scope zoom, and responsive UI scaling) optimized for smooth 60 FPS performance in Unity 6 URP.",
+      "Engineered a modular 8-weapon tactical arsenal with dynamic attachments (optics, suppressors, foregrips, lasers), ADS scope alignment, custom recoil curves, and an in-game inventory/shop system.",
+      "Built a real-time skinned-mesh dismemberment system in C# using runtime BakeMesh vertex and bone-weight extraction for physically simulated limb detachment.",
+      "Designed procedural combat feedback including 3D starburst muzzle flash meshes, directional hit-shake, dynamic BPM heartbeat audio synthesis, and 3D spatial soundscapes.",
+      "Developed dual mobile touch HUD controls (virtual joystick, auto-fire, ADS zoom) and desktop input optimized for 60 FPS in Unity 6 URP.",
+    ],
+  },
+  {
+    title: "Arrow Out — Published Mobile Puzzle Game (Google Play)",
+    subtitle: "Game Developer & Publisher · Phaser 3, React, HTML5 Canvas",
+    href: "/Projects/arrow-out",
+    externalUrl: "https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout",
+    externalLabel: "Google Play",
+    points: [
+      "Published and live on Google Play Store (com.ahsstudio.arrowout) with responsive mobile touch controls and smooth level progression.",
+      "Engineered clean puzzle mechanics, cross-device UI scaling, and compliant ad mediation (AdMob & Start.io).",
+    ],
+  },
+  {
+    title: "AI Content & Workflow Automation Pipelines",
+    subtitle: "AI Automation Builder · Python, AI Agents, LLM Integrations, ETL",
+    href: "/Projects/ai-content-video-pipeline",
+    points: [
+      "Built automated AI content/video generation pipelines combining LLM scripting, voice/asset synthesis, and automated rendering.",
+      "Designed AI agent workflows and ETL pipelines syncing REST APIs with MySQL/MongoDB data stores.",
     ],
   },
 ];
 
-const skills = [
-  "Next.js",
-  "React.js",
-  "Node.js",
-  "TypeScript",
-  "JavaScript",
-  "Tailwind CSS",
-  "HTML5 & CSS3",
-  "REST APIs",
-  "Git & GitHub",
-  "PostgreSQL / MySQL",
-  "Unity 6 (URP)",
-  "C#",
-  "UI/UX Systems",
-  "Accessibility (a11y)",
-  "Performance Optimization",
-];
+const orderedSkills = siteConfig.skillGroups.flatMap((group) => group.items);
 
 export default function Resume() {
   return (
@@ -90,8 +104,8 @@ export default function Resume() {
       <header className="resume-header page-container">
         <div className="resume-avatar hero-animate">
           <Image
-            src="/ahsan.png"
-            alt="Ahsan Ali Soomro (Ahsan Soomro) — Full Stack Developer and UI Engineer"
+            src={siteConfig.heroImage}
+            alt="Ahsan Ali Soomro (Ahsan Soomro) — Game Developer, AI Workflows & Full-Stack Engineer"
             fill
             priority
             className="about-image"
@@ -100,14 +114,16 @@ export default function Resume() {
         <div className="resume-intro hero-animate">
           <span className="section-index">Résumé / Experience</span>
           <h1>Ahsan Ali Soomro</h1>
-          <p>Full Stack Developer & UI Engineer</p>
+          <p>
+            Game Developer (Unity 6 · C# · Godot) · AI Workflows · Full-Stack Engineer
+          </p>
           <div className="resume-contact">
-            <a href={`mailto:${siteConfig.email}`}><IconMail /> Email</a>
+            <a href={`mailto:${siteConfig.email}`}><IconMail /> {siteConfig.email}</a>
             <a href={`tel:${siteConfig.phone}`}><IconPhone /> Call</a>
             <span><IconMapPin /> Hyderabad, Pakistan · Remote</span>
           </div>
         </div>
-        <a href="/Ahsan_Soomro_Resume.pdf" download className="button-primary hero-animate">
+        <a href="/Ahsan Ali Soomro - CV.pdf" download className="button-primary hero-animate">
           Download PDF <IconDownload size={18} />
         </a>
       </header>
@@ -117,13 +133,13 @@ export default function Resume() {
           <Reveal className="resume-block">
             <span className="section-index">Profile</span>
             <p>
-              Full Stack Developer specializing in building maintainable, accessible, and high-performance product experiences with modern JavaScript/TypeScript tools.
+              Game Developer (Mobile &amp; Steam), AI Automation &amp; Workflows Builder, and Full-Stack Engineer shipping Unity 6/Godot games, LLM automation pipelines, and scalable React/Next.js systems.
             </p>
           </Reveal>
           <Reveal className="resume-block" delay={80}>
             <span className="section-index">Core skills</span>
             <div className="resume-skills">
-              {skills.map((skill) => (
+              {orderedSkills.map((skill) => (
                 <span key={skill}>{skill}</span>
               ))}
             </div>
@@ -139,18 +155,25 @@ export default function Resume() {
                 <IconBrandLinkedin /> LinkedIn
               </a>
               <a
-                href={siteConfig.socialLinks.devto}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <DevToIcon /> DEV.to
-              </a>
-              <a
                 href={siteConfig.socialLinks.github}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <IconBrandGithub /> GitHub
+              </a>
+              <a
+                href={siteConfig.socialLinks.googlePlayArrowOut}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <IconBrandGooglePlay /> Google Play (Arrow Out)
+              </a>
+              <a
+                href={siteConfig.socialLinks.devto}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <DevToIcon /> DEV.to
               </a>
             </div>
           </Reveal>
@@ -159,7 +182,7 @@ export default function Resume() {
         <div className="resume-main">
           <Reveal>
             <span className="section-index">01 / Experience</span>
-            <h2 className="resume-section-title">Where I&apos;ve worked.</h2>
+            <h2 className="resume-section-title">Where I&apos;ve built &amp; shipped.</h2>
           </Reveal>
           <div className="timeline">
             {experience.map((job, i) => (
@@ -182,8 +205,8 @@ export default function Resume() {
           </div>
 
           <Reveal className="education-block">
-            <span className="section-index">02 / Projects</span>
-            <h2 className="resume-section-title">Featured engineering.</h2>
+            <span className="section-index">02 / Featured Projects</span>
+            <h2 className="resume-section-title">Games, AI &amp; Systems.</h2>
             <div className="timeline">
               {featuredProjects.map((proj, i) => (
                 <Reveal as="article" className="timeline-item" delay={i * 100} key={proj.title}>
@@ -193,13 +216,26 @@ export default function Resume() {
                       <h3>{proj.title}</h3>
                       <p>{proj.subtitle}</p>
                     </div>
-                    <Link
-                      href={proj.href}
-                      className="text-link"
-                      style={{ fontSize: "12px", whiteSpace: "nowrap", height: "fit-content" }}
-                    >
-                      View case study <IconArrowUpRight size={15} />
-                    </Link>
+                    <div style={{ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap" }}>
+                      {proj.externalUrl && (
+                        <a
+                          href={proj.externalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-link"
+                          style={{ fontSize: "12px", whiteSpace: "nowrap" }}
+                        >
+                          {proj.externalLabel} <IconArrowUpRight size={15} />
+                        </a>
+                      )}
+                      <Link
+                        href={proj.href}
+                        className="text-link"
+                        style={{ fontSize: "12px", whiteSpace: "nowrap", height: "fit-content" }}
+                      >
+                        Case study <IconArrowUpRight size={15} />
+                      </Link>
+                    </div>
                   </div>
                   <ul>
                     {proj.points.map((point) => (

@@ -1,6 +1,7 @@
 import Hero from "../components/Hero";
 import Services from "../components/Services";
 import FeaturedProjects from "../components/FeaturedProjects";
+import SkillsSection from "../components/SkillsSection";
 import ContactCta from "../components/ContactCta";
 import { SITE_URL, siteConfig } from "@/config/site";
 
@@ -17,9 +18,11 @@ export const metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: `${siteConfig.name} (${siteConfig.alternateName}) - ${siteConfig.role}`,
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
+        alt: `${siteConfig.name} — Game Developer (Unity 6 · C# · Godot) | AI Workflows | Full-Stack Engineer`,
       },
     ],
   },
@@ -56,6 +59,7 @@ export default function HomePage() {
       <Hero />
       <Services />
       <FeaturedProjects limit={6} />
+      <SkillsSection sectionNumber="03" id="skills" />
       <ContactCta />
     </main>
   );

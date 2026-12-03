@@ -2,7 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { IconArrowUpRight, IconBrandGithub, IconBrandLinkedin, IconDownload } from "@tabler/icons-react";
+import {
+  IconArrowUpRight,
+  IconBrandGithub,
+  IconBrandGooglePlay,
+  IconBrandLinkedin,
+  IconDownload,
+  IconMail,
+} from "@tabler/icons-react";
 import { siteConfig } from "@/config/site";
 
 function DevToIcon({ size = 19, className = "" }) {
@@ -25,62 +32,91 @@ export default function Hero() {
     <section className="hero-section" aria-labelledby="hero-heading">
       <div className="hero-layout">
         <div className="hero-copy">
-          <div className="availability hero-animate"><span /> Available for select projects</div>
-          <p className="hero-kicker hero-animate">Full Stack Developer · UI Engineer</p>
+          <div className="availability hero-animate">
+            <span /> Open to Remote Roles &amp; Collaborations
+          </div>
+
           <h1 id="hero-heading" className="hero-title hero-animate">
             Ahsan Ali Soomro
           </h1>
-          <p className="hero-description hero-animate">
-            Ahsan Ali Soomro (Ahsan Soomro) is a Full Stack Developer from Hyderabad, Pakistan, specializing in Next.js, React, Node.js, and TypeScript. Crafting fast, scalable, and intuitive web products from conception to production.
+
+          <p className="hero-tagline hero-animate">
+            Game Developer (Unity 6 · C# · Godot) | Building Mobile &amp; Steam Games + AI Workflows | Full-Stack (React/Next.js)
           </p>
+
+          <p className="hero-description hero-animate">
+            Ahsan Ali Soomro (Ahsan Soomro) designs and ships mobile and Steam games, builds practical AI automation pipelines and agents, and engineers scalable full-stack web applications.
+          </p>
+
           <div className="hero-actions hero-animate">
-            <Link href="/Projects" className="button-primary">Explore my work <IconArrowUpRight size={18} /></Link>
-            <Link href="/Resume" className="button-ghost">View résumé <IconDownload size={17} /></Link>
+            <Link href="/Projects" className="button-primary">
+              Explore Games &amp; Projects <IconArrowUpRight size={18} />
+            </Link>
+            <Link href="/Resume" className="button-ghost">
+              Download Résumé <IconDownload size={17} />
+            </Link>
+            <Link href="/Hire" className="button-ghost">
+              Remote Roles &amp; Contact <IconMail size={17} />
+            </Link>
           </div>
+
           <div className="hero-meta hero-animate">
-            <div><strong>4+</strong><span>Years building</span></div>
-            <div><strong>25+</strong><span>Projects shipped</span></div>
-            <div><strong>12+</strong><span>Happy clients</span></div>
+            <div><strong>Mobile &amp; Steam</strong><span>Game Builds</span></div>
+            <div><strong>AI Workflows</strong><span>Agents &amp; Pipelines</span></div>
+            <div><strong>25+</strong><span>Projects Shipped</span></div>
           </div>
         </div>
 
         <div className="hero-visual hero-animate">
           <div className="portrait-frame">
-            <span className="frame-corner top-left" /><span className="frame-corner bottom-right" />
+            <span className="frame-corner top-left" />
+            <span className="frame-corner bottom-right" />
             <Image
-              src="/ahsana.png"
-              alt="Ahsan Ali Soomro (Ahsan Soomro) - Full Stack Developer"
+              src={siteConfig.heroImage}
+              alt="Ahsan Ali Soomro (Ahsan Soomro) — Game Developer, AI Workflows Builder & Full-Stack Engineer"
               fill
               priority
               sizes="(max-width: 768px) 85vw, 42vw"
               className="portrait-image"
             />
             <div className="portrait-shade" />
-            <div className="code-chip chip-one"><i /> Next.js / TypeScript</div>
-            <div className="code-chip chip-two">Full Stack · React</div>
+            <div className="code-chip chip-one"><i /> Unity 6 · C# · Godot</div>
+            <div className="code-chip chip-two">AI Workflows · Next.js</div>
           </div>
-          <div className="social-rail" aria-label="Social profiles">
-            <a
-              href={siteConfig.socialLinks.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub - Ahsan Ali Soomro"
-            >
-              <IconBrandGithub size={19} />
-            </a>
+          <div className="social-rail" aria-label="Social and store profiles">
             <a
               href={siteConfig.socialLinks.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn - Ahsan Ali Soomro"
+              title="LinkedIn"
             >
               <IconBrandLinkedin size={19} />
+            </a>
+            <a
+              href={siteConfig.socialLinks.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub - Ahsan Ali Soomro"
+              title="GitHub"
+            >
+              <IconBrandGithub size={19} />
+            </a>
+            <a
+              href={siteConfig.socialLinks.googlePlayArrowOut}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Arrow Out on Google Play Store"
+              title="Google Play Store"
+            >
+              <IconBrandGooglePlay size={18} />
             </a>
             <a
               href={siteConfig.socialLinks.devto}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="DEV.to - Ahsan Ali Soomro"
+              title="DEV.to"
             >
               <DevToIcon size={18} />
             </a>

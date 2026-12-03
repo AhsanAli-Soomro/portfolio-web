@@ -2,7 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { IconArrowUpRight, IconBrandGithub, IconBrandLinkedin, IconMail } from "@tabler/icons-react";
+import {
+  IconArrowUpRight,
+  IconBrandGithub,
+  IconBrandGooglePlay,
+  IconBrandLinkedin,
+  IconMail,
+} from "@tabler/icons-react";
 import Cards from "./Cards";
 import Reveal from "./Reveal";
 import { siteConfig } from "@/config/site";
@@ -22,21 +28,6 @@ function DevToIcon({ size = 18, className = "" }) {
   );
 }
 
-const stack = [
-  "Next.js",
-  "React",
-  "Node.js",
-  "TypeScript",
-  "JavaScript",
-  "Tailwind CSS",
-  "REST APIs",
-  "PostgreSQL / MySQL",
-  "UI Systems",
-  "Accessibility",
-  "Performance",
-  "AWS",
-];
-
 export default function About() {
   return (
     <main className="inner-page">
@@ -47,11 +38,15 @@ export default function About() {
             Ahsan Ali Soomro
           </h1>
           <p className="page-lead hero-animate">
-            Ahsan Ali Soomro (Ahsan Soomro) is a Full Stack Developer and UI Engineer based in Hyderabad, Pakistan, specializing in modern web ecosystems including Next.js, React, Node.js, and TypeScript. He bridges modern design systems with robust software architecture to craft intuitive, accessible, and high-performance digital products.
+            Ahsan Ali Soomro (Ahsan Soomro) is a Game Developer (Unity 6 · C# · Godot), AI Automation &amp; Workflows Builder, and Full-Stack Engineer based in Hyderabad, Pakistan. I design and ship Mobile &amp; Steam games, engineer practical AI agent pipelines, and build scalable React/Next.js applications.
           </p>
           <div className="about-actions hero-animate">
-            <Link href="/Hire" className="button-primary">Work with me <IconArrowUpRight size={18} /></Link>
-            <a href={`mailto:${siteConfig.email}`} className="button-ghost">Say hello <IconMail size={17} /></a>
+            <Link href="/Hire" className="button-primary">
+              Remote Roles &amp; Contact <IconArrowUpRight size={18} />
+            </Link>
+            <a href={`mailto:${siteConfig.email}`} className="button-ghost">
+              Email Ahsan <IconMail size={17} />
+            </a>
           </div>
           <div className="about-socials hero-animate" aria-label="Professional Profiles">
             <a
@@ -63,14 +58,6 @@ export default function About() {
               <IconBrandLinkedin /> LinkedIn
             </a>
             <a
-              href={siteConfig.socialLinks.devto}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="DEV.to profile of Ahsan Ali Soomro"
-            >
-              <DevToIcon /> DEV.to
-            </a>
-            <a
               href={siteConfig.socialLinks.github}
               target="_blank"
               rel="noopener noreferrer"
@@ -78,36 +65,57 @@ export default function About() {
             >
               <IconBrandGithub /> GitHub
             </a>
+            <a
+              href={siteConfig.socialLinks.googlePlayArrowOut}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Arrow Out live on Google Play Store"
+            >
+              <IconBrandGooglePlay /> Arrow Out (Google Play)
+            </a>
+            <a
+              href={siteConfig.socialLinks.devto}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="DEV.to profile of Ahsan Ali Soomro"
+            >
+              <DevToIcon /> DEV.to
+            </a>
           </div>
         </div>
         <div className="about-portrait hero-animate">
           <div className="about-image-wrap">
             <Image
-              src="/ahsan.png"
-              alt="Ahsan Ali Soomro (Ahsan Soomro) - Full Stack Developer based in Hyderabad, Pakistan"
+              src={siteConfig.heroImage}
+              alt="Ahsan Ali Soomro (Ahsan Soomro) — Game Developer, AI Workflows Builder & Full-Stack Engineer"
               fill
               priority
               className="about-image"
             />
           </div>
-          <div className="experience-badge"><strong>4+</strong><span>Years of<br />experience</span></div>
+          <div className="experience-badge">
+            <strong>4+</strong>
+            <span>Years building<br />games &amp; software</span>
+          </div>
         </div>
       </section>
 
       <section className="page-container about-story" aria-labelledby="story-heading">
         <Reveal className="story-heading">
           <span className="section-index">The story / 02</span>
-          <h2 id="story-heading">Crafting software that balances elegance, reliability, and scale.</h2>
+          <h2 id="story-heading">
+            Building games, autonomous AI workflows &amp; resilient web systems.
+          </h2>
         </Reveal>
         <Reveal className="story-copy" delay={100}>
           <p>
-            With more than four years of hands-on software development experience, my passion lies in transforming sophisticated concepts into smooth, high-impact web applications. Based in Hyderabad, Pakistan, I work with clients and engineering teams globally, taking ideas from wireframe to reliable, production-ready software.
+            On the game development front, I build interactive experiences from core mechanics to store deployment—including my live Google Play puzzle title <strong>Arrow Out</strong> and my flagship 3D tactical survival shooter <strong>Dead Trail - Sector 7 (Zombie Jungle Survival)</strong> built in Unity 6 (URP) &amp; C# for Mobile and Steam, alongside Godot 4, Phaser 3, and Three.js builds.
           </p>
           <p>
-            My primary technology stack revolves around Next.js, React, Node.js, TypeScript, and Tailwind CSS, backed by solid database design and cloud deployments. I place high value on Core Web Vitals, accessible UI components (WCAG standards), and maintainable architecture that scales gracefully as products grow.
+            In AI &amp; automation, I design practical LLM integrations, autonomous task agents, and Python-powered content/video generation and ETL pipelines that turn repetitive multi-hour production steps into dependable automated workflows.
           </p>
           <p>
-            Throughout my journey, I have delivered over 25 projects ranging from doctor-patient clinic platforms and AI tools to e-commerce portals and real-time dashboards. Every project is crafted with care, emphasizing user experience, code cleanliness, and measurable business outcomes.
+            Backed by consolidated full-stack engineering experience across React.js, Next.js, Node.js, TypeScript, PHP, MongoDB, and MySQL, I partner with remote teams and studios worldwide to ship polished software that performs reliably in production.
           </p>
         </Reveal>
       </section>
@@ -115,13 +123,32 @@ export default function About() {
       <section className="page-container stack-section" aria-labelledby="toolkit-heading">
         <Reveal>
           <span className="section-index">Toolkit / 03</span>
-          <h2 id="toolkit-heading" className="subpage-title">Technologies I work with.</h2>
+          <h2 id="toolkit-heading" className="subpage-title">
+            Skills &amp; Tech Stack.
+          </h2>
         </Reveal>
-        <div className="stack-grid">
-          {stack.map((item, i) => (
-            <Reveal className="stack-pill" delay={(i % 4) * 80} key={item}>
-              <span>{i < 9 ? `0${i + 1}` : i + 1}</span>
-              {item}
+        <div className="skills-pillars-grid" style={{ marginTop: "40px" }}>
+          {siteConfig.skillGroups.map((group, idx) => (
+            <Reveal
+              as="article"
+              className="glass-card skill-pillar-card"
+              delay={idx * 100}
+              key={group.title}
+            >
+              <div className="skill-pillar-top">
+                <span className="card-number" style={{ position: "static" }}>
+                  {group.index}
+                </span>
+                <span className="skill-pillar-sub">{group.subtitle}</span>
+              </div>
+              <h3>{group.title}</h3>
+              <div className="project-badges" style={{ marginTop: "14px" }}>
+                {group.items.map((skill) => (
+                  <span className="project-badge" key={skill}>
+                    {skill}
+                  </span>
+                ))}
+              </div>
             </Reveal>
           ))}
         </div>
