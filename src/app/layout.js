@@ -93,7 +93,26 @@ export default function RootLayout({ children }) {
         url: SITE_URL,
         image: siteConfig.ogImage,
         jobTitle: siteConfig.role,
+        description: siteConfig.personDescription,
         knowsAbout: siteConfig.skills,
+        founder: {
+          "@type": "Organization",
+          name: siteConfig.studio.name,
+          alternateName: siteConfig.studio.alternateName,
+          url: SITE_URL,
+        },
+        worksFor: [
+          {
+            "@type": "Organization",
+            name: siteConfig.studio.name,
+            alternateName: siteConfig.studio.alternateName,
+            url: SITE_URL,
+          },
+          {
+            "@type": "Organization",
+            name: "Verge Systems",
+          },
+        ],
         address: {
           "@type": "PostalAddress",
           addressLocality: siteConfig.location.city,

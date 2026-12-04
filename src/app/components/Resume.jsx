@@ -33,7 +33,7 @@ function DevToIcon({ size = 18, className = "" }) {
 const experience = [
   {
     role: "Indie Game Developer & AI Workflows Builder",
-    company: "AHS Studio · Mobile & Steam Releases",
+    company: "AHS Studio (ahsstudio) · Mobile & Steam Releases",
     date: "2024 — Present",
     points: [
       "Developing Dead Trail - Sector 7 (Zombie Jungle Survival), a 3D tactical FPS in Unity 6 (URP) & C# targeting Mobile and Steam with an 8-weapon modular arsenal, ADS alignment, skinned-mesh dismemberment, and shop/inventory systems.",
@@ -65,7 +65,7 @@ const experience = [
 const featuredProjects = [
   {
     title: "Dead Trail: Sector 7 — 3D Tactical Zombie Survival FPS",
-    subtitle: "Ahsan Dec Studio · Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C#",
+    subtitle: "AHS Studio (ahsstudio) · Solo Game Developer & Gameplay Programmer · Unity 6 (URP), C#",
     href: "/Projects/dead-trail",
     points: [
       "Engineered a modular tactical arsenal (Dual Pistols, M4A1 Carbine, Pump Shotgun, AK-47, G36C, FAMAS, SCAR-H, Marksman DMR) with modular optics (Iron Sights, Red Dot, Holo, 2x, 4x, 6x Sniper) and Combat Shop & Armory progression (Coins, Weapon Skins, Loadout Inventory).",
@@ -105,7 +105,7 @@ export default function Resume() {
         <div className="resume-avatar hero-animate">
           <Image
             src={siteConfig.heroImage}
-            alt="Ahsan Ali Soomro (Ahsan Soomro) — Game Developer, AI Workflows & Full-Stack Engineer"
+            alt="Ahsan Ali Soomro (Ahsan Soomro) — Game Developer, AI Workflows Builder & Full-Stack Engineer"
             fill
             priority
             className="about-image"
@@ -150,28 +150,28 @@ export default function Resume() {
               <a
                 href={siteConfig.socialLinks.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
               >
                 <IconBrandLinkedin /> LinkedIn
               </a>
               <a
                 href={siteConfig.socialLinks.github}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
               >
                 <IconBrandGithub /> GitHub
               </a>
               <a
                 href={siteConfig.socialLinks.googlePlayArrowOut}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
               >
                 <IconBrandGooglePlay /> Google Play (Arrow Out)
               </a>
               <a
                 href={siteConfig.socialLinks.devto}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
               >
                 <DevToIcon /> DEV.to
               </a>

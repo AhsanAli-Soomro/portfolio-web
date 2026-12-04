@@ -68,18 +68,18 @@ export const privacyPoliciesData = [
   {
     slug: "dead-trail",
     appName: "Dead Trail: Sector 7",
-    developer: "Ahsan Dec Studio",
+    developer: "AHS Studio (ahsstudio)",
     website: "https://ahsanalisoomro.vercel.app",
     effectiveDate: "December 3, 2026",
     intro:
-      "This Privacy Policy explains how Ahsan Dec Studio handles information when you play Dead Trail: Sector 7 on Android and supported mobile platforms.",
+      "This Privacy Policy explains how AHS Studio (ahsstudio) handles information when you play Dead Trail: Sector 7 on Android and supported mobile platforms.",
 
     sections: [
       {
         title: "Information Collection and Use",
         paragraphs: [
           "Dead Trail: Sector 7 is designed for offline and single-player tactical gameplay without requiring user account registration or login.",
-          "Ahsan Dec Studio does not directly collect, store, or transmit personally identifiable information (PII) such as your real name, email address, phone number, or home address on developer-owned servers.",
+          "AHS Studio (ahsstudio) does not directly collect, store, or transmit personally identifiable information (PII) such as your real name, email address, phone number, or home address on developer-owned servers.",
         ],
       },
       {
@@ -123,13 +123,13 @@ export const privacyPoliciesData = [
       {
         title: "Changes to This Policy & Contact Information",
         paragraphs: [
-          "Ahsan Dec Studio may update this Privacy Policy periodically as game features, ad integrations, or legal compliance requirements evolve. Any updates will be published on this page with a revised effective date.",
-          "If you have any questions, data safety inquiries, or support requests regarding Dead Trail: Sector 7, please contact Ahsan Dec Studio:",
+          "AHS Studio (ahsstudio) may update this Privacy Policy periodically as game features, ad integrations, or legal compliance requirements evolve. Any updates will be published on this page with a revised effective date.",
+          "If you have any questions, data safety inquiries, or support requests regarding Dead Trail: Sector 7, please contact AHS Studio (ahsstudio):",
         ],
         email: "ahsanalisoomro147@gmail.com",
         links: [
           {
-            label: "Ahsan Dec Studio Portfolio",
+            label: "AHS Studio (ahsstudio) Portfolio",
             href: "https://ahsanalisoomro.vercel.app",
           },
         ],

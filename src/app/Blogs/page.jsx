@@ -5,31 +5,33 @@ import { SITE_URL, siteConfig } from "@/config/site";
 const pageUrl = `${SITE_URL}/Blogs`;
 
 export const metadata = {
-  title: "Blogs & Articles | Ahsan Ali Soomro (Ahsan Soomro)",
+  title: "Blogs & Articles — Game Dev, AI Workflows & Full-Stack",
   description:
-    "Explore web development and engineering articles by Ahsan Ali Soomro (Ahsan Soomro) covering Next.js, React, TypeScript, and modern frontend tools.",
+    "Explore technical articles by Ahsan Ali Soomro (Ahsan Soomro) covering Game Development (Unity 6, C#, Godot), AI Automation & Workflows, and Full-Stack Engineering.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Blogs & Articles by Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Blogs & Articles by Ahsan Ali Soomro — Game Dev, AI & Full-Stack",
     siteName: siteConfig.name,
     description:
-      "Insights and articles on web development, Next.js, React, TypeScript, and modern engineering practices.",
+      "Insights and tutorials on Game Development (Unity 6, C#, Godot), AI Automation & Workflows, and Full-Stack React/Next.js Engineering.",
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
+        secureUrl: siteConfig.ogImage,
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
         alt: "Blogs by Ahsan Ali Soomro (Ahsan Soomro)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blogs by Ahsan Ali Soomro (Ahsan Soomro)",
+    title: "Blogs by Ahsan Ali Soomro — Game Dev, AI Workflows & Full-Stack",
     description:
-      "Latest articles and tutorials on Next.js, React, TypeScript, and modern web development.",
+      "Articles and tutorials on Unity 6, C#, Godot, AI automation workflows, and Full-Stack React/Next.js engineering.",
     images: [siteConfig.ogImage],
   },
   robots: { index: true, follow: true },

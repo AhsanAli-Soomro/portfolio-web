@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
   const title = `${blog.title} — Article by Ahsan Ali Soomro (Ahsan Soomro)`;
   const description =
     blog.description?.slice(0, 160) ||
-    "Technical article authored by Full Stack Developer Ahsan Ali Soomro.";
+    "Technical article on Game Development, AI Workflows, and Full-Stack Engineering by Ahsan Ali Soomro.";
   const image = blog.image ? `${SITE_URL}${blog.image}` : siteConfig.ogImage;
 
   return {

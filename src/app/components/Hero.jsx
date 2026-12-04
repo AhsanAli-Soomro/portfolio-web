@@ -87,7 +87,7 @@ export default function Hero() {
             <a
               href={siteConfig.socialLinks.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="LinkedIn - Ahsan Ali Soomro"
               title="LinkedIn"
             >
@@ -96,7 +96,7 @@ export default function Hero() {
             <a
               href={siteConfig.socialLinks.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="GitHub - Ahsan Ali Soomro"
               title="GitHub"
             >
@@ -105,7 +105,7 @@ export default function Hero() {
             <a
               href={siteConfig.socialLinks.googlePlayArrowOut}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="Arrow Out on Google Play Store"
               title="Google Play Store"
             >
@@ -114,7 +114,7 @@ export default function Hero() {
             <a
               href={siteConfig.socialLinks.devto}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="DEV.to - Ahsan Ali Soomro"
               title="DEV.to"
             >

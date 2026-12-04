@@ -57,9 +57,9 @@ export default function Hire() {
             </div>
           </div>
           <div className="about-socials hero-animate" style={{ marginTop: "28px" }}>
-            <a href="https://www.linkedin.com/in/ahsanali-soomro" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/AhsanAli-Soomro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout" target="_blank" rel="noopener noreferrer">Google Play (Arrow Out) ↗</a>
+            <a href="https://www.linkedin.com/in/ahsanali-soomro" target="_blank" rel="me noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/AhsanAli-Soomro" target="_blank" rel="me noopener noreferrer">GitHub ↗</a>
+            <a href="https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout" target="_blank" rel="me noopener noreferrer">Google Play (Arrow Out) ↗</a>
           </div>
         </section>
         <section className="contact-form-card hero-animate">

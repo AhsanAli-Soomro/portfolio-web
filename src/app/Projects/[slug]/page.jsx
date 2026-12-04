@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
   const title = `${project.title} — Project by Ahsan Ali Soomro (Ahsan Soomro)`;
   const description =
     project.description?.slice(0, 160) ||
-    "Project case study engineered by Full Stack Developer Ahsan Ali Soomro.";
+    "Game Development, AI Automation, or Full-Stack Engineering case study by Ahsan Ali Soomro.";
   const ogPath = project.ogImage || project.image;
   const imageUrl = ogPath ? `${SITE_URL}${ogPath}` : siteConfig.ogImage;
   const imageWidth = project.ogWidth || 1200;

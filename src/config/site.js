@@ -22,9 +22,15 @@ export const siteConfig = {
   titleTemplate: "%s | Ahsan Ali Soomro",
   description:
     "Portfolio of Ahsan Ali Soomro (Ahsan Soomro) — Game Developer (Unity 6, C#, Godot) shipping Mobile & Steam games, AI automation workflows, and full-stack Next.js apps.",
+  personDescription:
+    "Ahsan Ali Soomro (Ahsan Soomro) is a Game Developer specializing in Unity 6, C#, and Godot, an AI Automation & Workflows Builder, and a Full-Stack Engineer based in Hyderabad, Pakistan, and founder of AHS Studio (ahsstudio).",
   url: SITE_URL,
-  ogImage: `${SITE_URL}/ahsan-hero.jpg`,
-  heroImage: "/ahsan-hero.jpg",
+  ogImage: `${SITE_URL}/ahsan-ali-soomro.jpg`,
+  heroImage: "/ahsan-ali-soomro.jpg",
+  studio: {
+    name: "ahsstudio",
+    alternateName: "AHS Studio",
+  },
   email: "ahsanalisoomro147@gmail.com",
   phone: "+923173215380",
   googleSiteVerification: "BHq22lYaWsktu4xjtVQSfesRcXb-QFHwQPMbZxMBJhs",

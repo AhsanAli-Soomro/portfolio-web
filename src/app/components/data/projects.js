@@ -13,8 +13,8 @@ export const projectsData = [
     title: "Dead Trail: Sector 7",
     subtitle: "3D Tactical Zombie Survival FPS for Android",
     heading: "Dead Trail: Sector 7",
-    role: "Ahsan Dec Studio · Solo Game Developer & Gameplay Programmer",
-    publisher: "Ahsan Dec Studio (Ahsan Ali Soomro)",
+    role: "AHS Studio (ahsstudio) · Solo Game Developer & Gameplay Programmer",
+    publisher: "AHS Studio (ahsstudio) · Ahsan Ali Soomro",
     privacyPolicy: true,
     techStack: [
       "Unity 6 (URP)",
@@ -30,7 +30,7 @@ export const projectsData = [
     ogImage: "/screenshots/zombie-jungle-survival-og.jpg",
     ogWidth: 1200,
     ogHeight: 669,
-    mediaLabel: "Ahsan Dec Studio · Unity 6 (URP) · Android & Steam",
+    mediaLabel: "AHS Studio (ahsstudio) · Unity 6 (URP) · Android & Steam",
     features: [
       "Atmospheric 3D survival shooter set across quarantined Sector 7 forest trails with dynamic fog, 3D spatial soundscapes, and procedural combat feedback.",
       "Tactical Weapon Arsenal (Dual Pistols, M4A1 Carbine, Pump Shotgun, AK-47, G36C, FAMAS, SCAR-H, Marksman DMR) with modular optics (Iron Sights, Red Dot, Holo, 2x, 4x, 6x Sniper) and ADS scope alignment.",

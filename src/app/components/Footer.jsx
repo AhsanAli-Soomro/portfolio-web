@@ -38,7 +38,7 @@ export default function Footer() {
         <a
           href={siteConfig.socialLinks.linkedin}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           aria-label="LinkedIn profile of Ahsan Ali Soomro"
           className="footer-social-item"
         >
@@ -48,7 +48,7 @@ export default function Footer() {
         <a
           href={siteConfig.socialLinks.github}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           aria-label="GitHub profile of Ahsan Ali Soomro"
           className="footer-social-item"
         >
@@ -58,7 +58,7 @@ export default function Footer() {
         <a
           href={siteConfig.socialLinks.googlePlayArrowOut}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           aria-label="Arrow Out on Google Play Store"
           className="footer-social-item"
         >
@@ -68,7 +68,7 @@ export default function Footer() {
         <a
           href={siteConfig.socialLinks.devto}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           aria-label="DEV.to profile of Ahsan Ali Soomro"
           className="footer-social-item"
         >

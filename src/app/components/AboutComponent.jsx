@@ -52,7 +52,7 @@ export default function About() {
             <a
               href={siteConfig.socialLinks.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="LinkedIn profile of Ahsan Ali Soomro"
             >
               <IconBrandLinkedin /> LinkedIn
@@ -60,7 +60,7 @@ export default function About() {
             <a
               href={siteConfig.socialLinks.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="GitHub profile of Ahsan Ali Soomro"
             >
               <IconBrandGithub /> GitHub
@@ -68,7 +68,7 @@ export default function About() {
             <a
               href={siteConfig.socialLinks.googlePlayArrowOut}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="Arrow Out live on Google Play Store"
             >
               <IconBrandGooglePlay /> Arrow Out (Google Play)
@@ -76,7 +76,7 @@ export default function About() {
             <a
               href={siteConfig.socialLinks.devto}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="DEV.to profile of Ahsan Ali Soomro"
             >
               <DevToIcon /> DEV.to

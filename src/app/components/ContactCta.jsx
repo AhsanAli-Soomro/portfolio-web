@@ -57,7 +57,7 @@ export default function ContactCta() {
           <a
             href={siteConfig.socialLinks.linkedin}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             aria-label="LinkedIn profile of Ahsan Ali Soomro"
           >
             <IconBrandLinkedin size={17} /> LinkedIn
@@ -65,7 +65,7 @@ export default function ContactCta() {
           <a
             href={siteConfig.socialLinks.googlePlayArrowOut}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             aria-label="Arrow Out on Google Play Store"
           >
             <IconBrandGooglePlay size={17} /> Google Play
@@ -73,7 +73,7 @@ export default function ContactCta() {
           <a
             href={siteConfig.socialLinks.github}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             aria-label="GitHub profile of Ahsan Ali Soomro"
           >
             <IconBrandGithub size={17} /> GitHub
@@ -81,7 +81,7 @@ export default function ContactCta() {
           <a
             href={siteConfig.socialLinks.devto}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             aria-label="DEV.to profile of Ahsan Ali Soomro"
           >
             <DevToIcon size={17} /> DEV.to
