@@ -127,6 +127,7 @@ export const siteConfig = {
 
   // Authoritative identity URLs for Person schema sameAs
   sameAs: [
+    "https://www.wikidata.org/wiki/Q142378172",
     "https://www.linkedin.com/in/ahsanali-soomro",
     "https://github.com/AhsanAli-Soomro",
     "https://play.google.com/store/apps/details?id=com.ahsstudio.arrowout",
