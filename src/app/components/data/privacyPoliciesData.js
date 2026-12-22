@@ -136,4 +136,48 @@ export const privacyPoliciesData = [
       },
     ],
   },
+  {
+    slug: "gummy-guy",
+    appName: "Gummy Guy",
+    developer: "Ahsan Ali Soomro",
+    effectiveDate: "December 21, 2026",
+    intro:
+      "Gummy Guy is an offline puzzle game. This policy explains how the current version handles information.",
+    sections: [
+      {
+        title: "Information used by the game",
+        paragraphs: [
+          "The game stores gameplay information on your device: level progress, stars and coins, reward claims, reward box timers, daily and weekly challenge progress, power inventory, selected and unlocked skins and shapes, temporary shape rental expiry times, and sound settings. The device date and time are used locally to run timed rewards and rentals.",
+          "The current game does not require an account or ask for your name, email address, contacts, location, camera, or microphone. It does not send gameplay information to the developer or to third parties. It has no advertising, analytics, or tracking SDK in the current version.",
+        ],
+      },
+      {
+        title: "How information is used and shared",
+        paragraphs: [
+          "Local gameplay information is used only to remember your choices and progress and to run game features. The game itself does not transmit or share it. Your device or platform may provide its own backup features under your device settings; those are outside the game.",
+          "If you choose to email support, we receive the email address and information you send. We use that information to answer your request. Your email provider and our email provider process that correspondence. We do not sell support messages or use them for advertising. A web host serving this policy may also receive ordinary web request data, such as an IP address, under its own practices; the offline game does not send gameplay data to that page.",
+        ],
+      },
+      {
+        title: "Storage, security, and deletion",
+        paragraphs: [
+          "Gameplay information stays in the app's local storage until you clear the app's data or uninstall it. We do not offer a developer-operated cloud backup or account in the current version. Device storage protections depend on your operating system and device settings.",
+          "Support emails are kept only as needed to respond to your request or meet applicable legal obligations. You can ask us to delete a support email by contacting the address below.",
+        ],
+      },
+      {
+        title: "Children",
+        paragraphs: [
+          "We do not knowingly request personal information from children through the game. If a child emails support, a parent or guardian can contact us to ask for deletion of that message.",
+        ],
+      },
+      {
+        title: "Changes and contact",
+        paragraphs: [
+          "If game features or data practices change, this policy will be updated before those changes are released.",
+        ],
+        email: "dev.ahsan01@gmail.com",
+      },
+    ],
+  },
 ];

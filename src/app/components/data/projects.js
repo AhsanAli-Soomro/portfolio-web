@@ -77,6 +77,32 @@ export const projectsData = [
   },
 
   {
+    slug: "gummy-guy",
+    category: "Game Development",
+    featured: true,
+    title: "Gummy Guy",
+    subtitle: "Offline stretch-and-stick climbing puzzle game",
+    heading: "Gummy Guy — Stretch, Stick & Climb",
+    role: "Solo Game Developer",
+    publisher: "Ahsan Ali Soomro",
+    privacyPolicy: true,
+    techStack: ["HTML5 Canvas", "JavaScript", "Vite", "Mobile Touch Controls", "Offline Gameplay"],
+    description:
+      "A colorful portrait climbing puzzle game with a four-limbed jelly alien. Stretch and stick its hands to walls, dodge saws and slippery oil, press wall buttons to open doors, and climb through 100 increasingly challenging levels. The game includes coins, powers, skins, shapes, timed rewards, and locally saved progress.",
+    image: "/gummy-guy-logo.png",
+    ogImage: "/gummy-guy-logo.png",
+    ogWidth: 1024,
+    ogHeight: 1024,
+    mediaLabel: "Gummy Guy · Offline mobile puzzle game",
+    features: [
+      "Four draggable, stretchy limbs that stick to walls; losing grip or stretching too far changes the character's fate.",
+      "100 climbing levels with scrolling layouts, rotating saws, slippery oil, moving platforms, wall switches, and locked doors.",
+      "Coins, a power shop, character skins and shapes, daily rewards, timed reward boxes, and daily and weekly challenges.",
+      "Portrait layout with touch and mouse controls, sound effects, background music, and offline local save data.",
+    ],
+  },
+
+  {
     slug: "ai-content-video-pipeline",
     category: "AI & Automation",
     featured: true,
